@@ -1,0 +1,4 @@
+# Optional dependencies for metadata enrichment scripts.
+pyasn>=1.6.2
+grpcio>=1.62
+protobuf>=5.28.1
